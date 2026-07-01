@@ -1,0 +1,23 @@
+# environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# langgraph / langsmith
+.langgraph_cache/
+
+# chromadb (if you add it later)
+chroma_db/
+
+# os
+.DS_Store
+
+# ide
+.vscode/
+.idea/
+
+# logs
+*.log
