@@ -91,19 +91,6 @@ python main.py
 
 🎯 Question: The Monty Hall problem: should you switch doors? Explain whether probability is affected by the host's action.
 
-Running generators in parallel...
-INFO:google_genai.models:AFC is enabled with max remote calls: 10.
-INFO:google_genai.models:AFC is enabled with max remote calls: 10.
-INFO:google_genai.models:AFC is enabled with max remote calls: 10.
-INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
-INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
-INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
-INFO:google_genai.models:AFC is enabled with max remote calls: 10.
-INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
-INFO:agents.critic:Critic succeeded on attempt 1
-INFO:google_genai.models:AFC is enabled with max remote calls: 10.
-INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
-
 ============================================================
 CRITIC SCORES:
   detail_agent: 100.0/100
@@ -134,5 +121,5 @@ Here's why:
 
 4.  **Addressing the "50/50" Intuition Trap:** Many people mistakenly believe that after one goat door is revealed, the chances become 50/50 between the two remaining closed doors. This is incorrect because it ignores the host's knowledge and constrained actions. If the host didn't know where the car was and randomly opened a door that *happened* to be a goat, then the probabilities would indeed be 50/50. However, the host's *guarantee* to always open a goat door from the unchosen set is the critical piece of information that makes switching advantageous.
 
-In summary, the host's informed and constrained action provides new information that fundamentally changes the probabilities. It's not just "an action," but a strategic move that allows the player to leverage the initial 2/3 probability of the unchosen doors, making switching the optimal strategy.
+* In summary, the host's informed and constrained action provides new information that fundamentally changes the probabilities. It's not just "an action," but a strategic move that allows the player to leverage the initial 2/3 probability of the unchosen doors, making switching the optimal strategy.
 ============================================================
